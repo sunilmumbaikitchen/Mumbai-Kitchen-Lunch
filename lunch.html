@@ -3,29 +3,31 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mumbai Kitchen Lunch - Order Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mumbai Kitchen Lunch - Menu & Order</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial;background:#fffaf2;color:#30251e}
-header{background:#542516;color:white;padding:18px;text-align:center}
-.logo{color:#ffd36b;font-size:23px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin:10px}
-.hero{background:linear-gradient(120deg,#592719,#a64b24);color:white;text-align:center;padding:40px 15px}
-main{max-width:1000px;margin:auto;padding:20px}
-h2{text-align:center;color:#71351e;margin-top:35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+body{margin:0;font-family:Arial,sans-serif;background:#fffaf2;color:#30251e}
+header{background:#542516;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:bold;color:#ffd36b}
+nav a{color:white;text-decoration:none;margin:9px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#592719,#a64b24);color:white;text-align:center;padding:45px 15px}
+.hero h1{font-size:34px}
+main{max-width:1100px;margin:auto;padding:20px 16px}
+h2{text-align:center;color:#71351e;margin:35px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:20px}
 .card{background:white;border-radius:13px;overflow:hidden;box-shadow:0 3px 14px #0001}
-.card img{width:100%;height:180px;object-fit:cover}
-.details{padding:16px}
-.details h3{color:#71351e}
+.card img{width:100%;height:175px;object-fit:cover;display:block}
+.details{padding:15px}
+.details h3{color:#71351e;margin:4px 0 10px}
 .price{color:#a34820;font-weight:bold}
 input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:7px;font-size:16px}
-label{font-size:14px;font-weight:bold}
-.orderbox{background:white;padding:22px;border-radius:13px;margin-top:35px}
-.total{text-align:center;font-size:25px;font-weight:bold;color:#a34820;margin:20px}
-button{width:100%;padding:16px;background:#542516;color:white;border:0;border-radius:8px;font-size:17px;font-weight:bold}
+label{font-size:13px;font-weight:bold}
+.orderbox{background:white;padding:22px;border-radius:13px;margin-top:35px;box-shadow:0 3px 14px #0001}
+.total{text-align:center;font-size:27px;font-weight:bold;color:#a34820;margin:22px}
+button{width:100%;padding:16px;background:#542516;color:white;border:0;border-radius:8px;font-size:17px;font-weight:bold;cursor:pointer}
 footer{background:#542516;color:white;text-align:center;padding:25px;margin-top:35px}
+@media(max-width:550px){header{justify-content:center;gap:12px}.hero h1{font-size:27px}}
 </style>
 </head>
 <body>
@@ -39,110 +41,17 @@ footer{background:#542516;color:white;text-align:center;padding:25px;margin-top:
 </header>
 
 <div class="hero">
-<h1>Delicious Lunch Menu</h1>
+<h1>Our Delicious Food Menu</h1>
 <p>Fresh Food • Great Taste • Made With Love</p>
 </div>
 
 <main>
 
-<h2>🍛 Indian Lunch</h2>
-<div class="grid">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700" alt="Veg Thali">
-<div class="details">
-<h3>Special Veg Thali</h3>
-<p class="price">₹120</p>
-<input type="hidden" class="item" data-name="Special Veg Thali" data-price="120">
-<label>Quantity</label>
-<input type="number" class="qty" min="0" value="0">
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700" alt="Dal Rice">
-<div class="details">
-<h3>Dal Rice</h3>
-<p class="price">₹80</p>
-<input type="hidden" class="item" data-name="Dal Rice" data-price="80">
-<label>Quantity</label>
-<input type="number" class="qty" min="0" value="0">
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700" alt="Paneer Lunch">
-<div class="details">
-<h3>Paneer Lunch</h3>
-<p class="price">₹150</p>
-<input type="hidden" class="item" data-name="Paneer Lunch" data-price="150">
-<label>Quantity</label>
-<input type="number" class="qty" min="0" value="0">
-</div>
-</div>
-
-</div>
-
-<h2>🍜 Chinese & Noodles</h2>
-<div class="grid">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=700" alt="Veg Chinese">
-<div class="details">
-<h3>Veg Chinese</h3>
-<p class="price">Half ₹100 | Full ₹180</p>
-<input type="hidden" class="item" data-name="Veg Chinese">
-<label>Select Size</label>
-<select class="size">
-<option value="100">Half - ₹100</option>
-<option value="180">Full - ₹180</option>
-</select>
-<label>Quantity</label>
-<input type="number" class="qty" min="0" value="0">
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700" alt="Veg Noodles">
-<div class="details">
-<h3>Veg Noodles</h3>
-<p class="price">Half ₹100 | Full ₹180</p>
-<input type="hidden" class="item" data-name="Veg Noodles">
-<label>Select Size</label>
-<select class="size">
-<option value="100">Half - ₹100</option>
-<option value="180">Full - ₹180</option>
-</select>
-<label>Quantity</label>
-<input type="number" class="qty" min="0" value="0">
-</div>
-</div>
-
-</div>
-
-<h2>🥣 Soup</h2>
-<div class="grid">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Veg Soup">
-<div class="details">
-<h3>Veg Soup</h3>
-<p class="price">Half ₹60 | Full ₹100</p>
-<input type="hidden" class="item" data-name="Veg Soup">
-<label>Select Size</label>
-<select class="size">
-<option value="60">Half - ₹60</option>
-<option value="100">Full - ₹100</option>
-</select>
-<label>Quantity</label>
-<input type="number" class="qty" min="0" value="0">
-</div>
-</div>
-
-</div>
+<div id="menu"></div>
 
 <div class="orderbox">
 <h2>🛒 Your Order</h2>
+<div id="selectedItems">Please select your food items.</div>
 <div class="total">Total: ₹<span id="total">0</span></div>
 
 <form id="orderForm">
@@ -151,16 +60,16 @@ footer{background:#542516;color:white;text-align:center;padding:25px;margin-top:
 <input id="phone" type="tel" placeholder="Mobile Number" required>
 <textarea id="address" placeholder="Full Delivery Address" required></textarea>
 
+<label>Payment Method</label>
 <select id="payment" required>
 <option value="">Select Payment Method</option>
 <option>Cash on Delivery</option>
-<option>UPI Payment - Confirmation Required</option>
+<option>UPI Payment - Confirm with Restaurant</option>
 </select>
 
 <button type="submit">PLACE ORDER ON WHATSAPP</button>
 </form>
 </div>
-
 </main>
 
 <footer>
@@ -170,55 +79,142 @@ footer{background:#542516;color:white;text-align:center;padding:25px;margin-top:
 </footer>
 
 <script>
+const menu = [
+{
+category:"🍛 Indian Lunch",
+items:[
+["Special Veg Thali",120,120,"https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700"],
+["Dal Rice",80,80,"https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"],
+["Paneer Lunch",150,150,"https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700"]
+]
+},
+{
+category:"🥬 Veg Chinese",
+items:[
+["Veg Chinese",100,180,"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=700"],
+["Veg Noodles",100,180,"https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700"],
+["Veg Soup",60,100,"https://images.unsplash.com/photo-1547592180-85f173990554?w=700"],
+["Veg Hakka Noodles",100,180,"https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700"]
+]
+},
+{
+category:"🍗 Non-Veg Chinese",
+items:[
+["Chicken Chilli",140,240,"https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=700"],
+["Chicken Manchurian",140,240,"https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=700"],
+["Chicken Lollipop",150,260,"https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=700"],
+["Hakka Noodles",100,180,"https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700"],
+["Manchow Soup",70,120,"https://images.unsplash.com/photo-1547592180-85f173990554?w=700"]
+]
+},
+{
+category:"🍚 Fried Rice",
+items:[
+["Schezwan Fried Rice",100,180,"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=700"],
+["Veg Schezwan Fried Rice",100,180,"https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"],
+["Chinese Fried Rice",120,200,"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=700"],
+["Veg Fried Rice",100,180,"https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"]
+]
+},
+{
+category:"🍜 Noodles",
+items:[
+["Egg Noodles",100,180,"https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700"]
+]
+}
+];
+
+const menuRoot=document.getElementById("menu");
+
+menu.forEach((group,gi)=>{
+const heading=document.createElement("h2");
+heading.textContent=group.category;
+menuRoot.appendChild(heading);
+
+const grid=document.createElement("div");
+grid.className="grid";
+
+group.items.forEach((item,ii)=>{
+const [name,half,full,photo]=item;
+const card=document.createElement("div");
+card.className="card";
+card.innerHTML=`
+<img src="${photo}" alt="${name}" loading="lazy">
+<div class="details">
+<h3>${name}</h3>
+<p class="price">Half ₹${half} | Full ₹${full}</p>
+<label>Select Size</label>
+<select class="size">
+<option value="${half}">Half - ₹${half}</option>
+<option value="${full}">Full - ₹${full}</option>
+</select>
+<label>Quantity</label>
+<input type="number" class="qty" min="0" max="99" value="0">
+</div>`;
+card.dataset.name=name;
+grid.appendChild(card);
+});
+menuRoot.appendChild(grid);
+});
+
 function calculateTotal(){
 let total=0;
+let selected=[];
 document.querySelectorAll(".card").forEach(card=>{
-const qty=Math.max(0,Number(card.querySelector(".qty").value)||0);
+const qty=Math.max(0,Math.min(99,Number(card.querySelector(".qty").value)||0));
 const size=card.querySelector(".size");
-const item=card.querySelector(".item");
-const price=size?Number(size.value):Number(item.dataset.price);
+const price=Number(size.value);
+if(qty>0){
+const sizeName=size.options[size.selectedIndex].text.split(" - ")[0];
 total+=qty*price;
+selected.push(card.dataset.name+" ("+sizeName+") x "+qty+" = ₹"+qty*price);
+}
 });
 document.getElementById("total").textContent=total;
-return total;
+document.getElementById("selectedItems").innerHTML=selected.length
+?selected.map(x=>"<p>"+x+"</p>").join("")
+:"Please select your food items.";
+return {total,selected};
 }
 
-document.querySelectorAll(".qty,.size").forEach(el=>{
-el.addEventListener("input",calculateTotal);
-el.addEventListener("change",calculateTotal);
+document.addEventListener("input",e=>{
+if(e.target.matches(".qty,.size"))calculateTotal();
+});
+document.addEventListener("change",e=>{
+if(e.target.matches(".qty,.size"))calculateTotal();
 });
 
-document.getElementById("orderForm").addEventListener("submit",function(e){
+document.getElementById("orderForm").addEventListener("submit",e=>{
 e.preventDefault();
+
 const name=document.getElementById("name").value.trim();
 const phone=document.getElementById("phone").value.trim();
 const address=document.getElementById("address").value.trim();
 const payment=document.getElementById("payment").value;
-const total=calculateTotal();
+const order=calculateTotal();
 
-if(total<=0){alert("Please select at least one food item.");return;}
-if(!/^[0-9+\-\s]{10,16}$/.test(phone)){alert("Enter a valid mobile number.");return;}
-
-let items=[];
-document.querySelectorAll(".card").forEach(card=>{
-const qty=Math.max(0,Number(card.querySelector(".qty").value)||0);
-if(qty>0){
-const item=card.querySelector(".item");
-const size=card.querySelector(".size");
-const price=size?Number(size.value):Number(item.dataset.price);
-const sizeName=size?" ("+size.options[size.selectedIndex].text.split(" - ")[0]+")":"";
-items.push(item.dataset.name+sizeName+" x "+qty+" = ₹"+price*qty);
+if(order.total<=0){
+alert("Please select at least one item.");
+return;
 }
-});
+if(!/^[0-9+\-\s]{10,16}$/.test(phone)){
+alert("Please enter a valid mobile number.");
+return;
+}
 
-const message="NEW MUMBAI KITCHEN LUNCH ORDER\n\nCustomer: "+name+
-"\nPhone: "+phone+"\nAddress: "+address+
-"\n\nItems:\n"+items.join("\n")+
-"\n\nTotal: ₹"+total+"\nPayment: "+payment;
+const message=
+"NEW MUMBAI KITCHEN LUNCH ORDER\n\n"+
+"Name: "+name+"\n"+
+"Phone: "+phone+"\n"+
+"Address: "+address+"\n\n"+
+"Items:\n"+order.selected.join("\n")+
+"\n\nTotal: ₹"+order.total+
+"\nPayment: "+payment;
 
-window.open("https://wa.me/918286680673?text="+encodeURIComponent(message),"_blank");
+const url="https://wa.me/918286680673?text="+encodeURIComponent(message);
+const win=window.open(url,"_blank");
+if(!win) location.href=url;
 });
 </script>
-
 </body>
 </html>
